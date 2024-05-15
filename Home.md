@@ -1,2 +1,2 @@
-[Welcome to the pruebaWiki wiki!
-](https://www.moveapps.cl/assets/uploads/2023/01/Group-1.svg)
+ 
+![logo](https://github.com/skaotico/pruebaWiki/assets/11430659/4e7d80b2-021f-4979-9294-200c328ea826)
